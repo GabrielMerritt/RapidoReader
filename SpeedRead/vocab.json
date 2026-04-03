@@ -1,0 +1,54 @@
+{
+  "practice": {
+    "guerra": {
+      "foreign": "guerra",
+      "native": "war",
+      "n": 1,
+      "status": "getting_there",
+      "last_decreased": "2026-04-02"
+    },
+    "objetivos": {
+      "foreign": "objetivos",
+      "native": "objectives",
+      "n": 1,
+      "status": "getting_there",
+      "last_decreased": "2026-04-02"
+    },
+    "cuestión": {
+      "foreign": "cuestión",
+      "native": "issue",
+      "n": 1,
+      "status": "getting_there",
+      "last_decreased": "2026-04-02"
+    },
+    "lograr": {
+      "foreign": "lograr",
+      "native": "achieve",
+      "n": 3,
+      "status": "getting_there",
+      "last_decreased": "2026-04-02"
+    },
+    "just": {
+      "foreign": "just",
+      "native": "just",
+      "n": 2,
+      "status": "getting_there",
+      "last_decreased": "2026-04-02"
+    },
+    "hours": {
+      "foreign": "hours",
+      "native": "hours",
+      "n": 2,
+      "status": "getting_there",
+      "last_decreased": "2026-04-02"
+    },
+    "presentó": {
+      "foreign": "presentó",
+      "native": "presented",
+      "n": 4,
+      "status": "new",
+      "last_decreased": null
+    }
+  },
+  "mastered": {}
+}

@@ -1,0 +1,3105 @@
+Artemis II - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+History
+Toggle History subsection
+1.1
+Mission planning and the launch date selection (2017–2021)
+1.2
+Hardware development, testing and integration (2021–2026)
+1.3
+Launch date
+1.4
+Heat shield concerns
+2
+Crew
+3
+Mission
+Toggle Mission subsection
+3.1
+Mission overview
+3.1.1
+Launch
+3.1.2
+Earth orbit and systems checkout
+3.1.3
+Translunar injection
+3.1.4
+Lunar flyby
+3.1.5
+Re-entry and splashdown
+3.1.6
+News conference
+3.2
+Wake-up calls
+4
+Optical communications
+5
+CubeSat secondary payloads
+6
+Public outreach
+7
+Similar missions
+8
+See also
+9
+References
+10
+External links
+Toggle the table of contents
+Artemis II
+51 languages
+Aragonés
+العربية
+Беларуская
+भोजपुरी
+বাংলা
+Bosanski
+Català
+کوردی
+Čeština
+Чӑвашла
+Cymraeg
+Deutsch
+Ελληνικά
+Español
+Eesti
+Euskara
+فارسی
+Suomi
+Français
+עברית
+Magyar
+Հայերեն
+Bahasa Indonesia
+Italiano
+日本語
+ქართული
+Қазақша
+한국어
+Lietuvių
+Latviešu
+Македонски
+Bahasa Melayu
+Nederlands
+Norsk bokmål
+Polski
+Português
+Română
+Русский
+Simple English
+Slovenčina
+Slovenščina
+Српски / srpski
+Svenska
+தமிழ்
+తెలుగు
+ไทย
+Türkçe
+Українська
+Tiếng Việt
+中文
+IsiZulu
+Edit links
+Article
+Talk
+English
+Read
+View source
+View history
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+View source
+View history
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+2026 NASA crewed lunar flyby mission
+This article documents a
+current or recent
+spaceflight
+.
+Details may change as the mission progresses. Initial news reports may be
+unreliable
+. The
+last updates
+to this article
+may not reflect
+the most current information.
+For more information please see
+WikiProject Spaceflight
+.
+Please feel free to
+improve this article
+(but note that updates without valid and reliable references will be removed) or discuss changes on the
+talk page
+.
+(
+Learn how and when to remove this message
+)
+Artemis II
+The
+Space Launch System
+(SLS) rocket for Artemis II lifts off from Launch Complex 39B at NASA's Kennedy Space Center in Florida on
+April 1, 2026
+Names
+Artemis 2
+Exploration Mission-2 (EM-2)
+Mission type
+Crewed lunar flyby
+Operator
+NASA
+COSPAR ID
+2026-069A
+SATCAT
+no.
+68538
+Mission duration
+1 day, 7 hours and 37 minutes
+(in progress)
+10 days (
+planned
+)
+Spacecraft properties
+Spacecraft
+Orion CM-003
+Integrity
+[
+1
+]
+ESM-2
+Manufacturer
+Orion:
+Lockheed Martin
+ESM:
+Airbus
+Crew
+Crew size
+4
+Members
+Reid Wiseman
+Victor Glover
+Christina Koch
+Jeremy Hansen
+Start of mission
+Launch date
+April 1, 2026, 22:35:12
+UTC
+(6:35:12 p.m.
+EDT
+)
+[
+2
+]
+[
+3
+]
+Rocket
+Space Launch System
+Launch site
+Kennedy
+,
+LC-39B
+[
+4
+]
+End of mission
+Recovered by
+U.S. Navy
+(
+San Antonio
+-class amphibious transport dock
+)
+Landing date
+NET
+April 11, 2026, 00:21 UTC (April 10, 5:21 p.m.
+PDT
+)
+[
+5
+]
+Landing site
+Pacific Ocean (
+planned
+)
+Flyby of
+Moon
+Distance
+4,700 mi (7,600 km; 4,100 nmi) (
+planned
+)
+[
+6
+]
+Mission insignia
+Official crew portrait,
+clockwise
+from left:
+Koch
+,
+Glover
+,
+Hansen
+and
+Wiseman
+Artemis program
+←
+Artemis I
+Artemis III
+→
+Artemis II
+is a ten-day U.S.
+spaceflight
+to send four astronauts on a
+flyby
+around the
+Moon
+and back to Earth. Launched from
+Kennedy Space Center
+on
+April 1, 2026
+, the mission is crewed by
+NASA
+astronauts
+Reid Wiseman
+,
+Victor Glover
+, and
+Christina Koch
+, along with
+Canadian Space Agency
+astronaut
+Jeremy Hansen
+. It is the second flight of the
+Space Launch System
+(SLS), the first crewed mission of the
+Orion spacecraft
+, and the first crewed mission beyond
+low Earth orbit
+since
+Apollo 17
+in December 1972.
+On the mission's first day, Glover became the first
+person of color
+, Koch
+the first woman
+, Wiseman the oldest person, and Hansen the first non-U.S. citizen to travel beyond low Earth orbit. The mission is expected to set several
+human spaceflight records
+, including distance from Earth (252,799 miles [406,841 km]); distance beyond the Moon (about 4,700 miles [7,600 km]); and velocity (atmospheric reentry speed of about 25,000 miles per hour [40,000 km/h]).
+Artemis II is a flight test supporting subsequent missions in the
+Artemis program
+that are planned to return humans to the lunar surface in 2028 for the first time since Apollo 17. The mission was originally designated
+Exploration Mission-2
+(EM-2) and was initially intended to support the now-canceled
+Asteroid Redirect Mission
+, proposed in 2013. Its objectives were revised after the establishment of the Artemis program in 2017. The mission objectives are similar to those of
+Apollo 8
+in 1968, the first crewed lunar flight during the
+Apollo program
+. However, its planned
+free-return trajectory
+more closely resembles that flown by
+Apollo 13
+, although Artemis is planned to fly much further away from the Moon.
+History
+Mission planning and the launch date selection (2017–2021)
+In 2017, Exploration Mission-2 was a projected single-launch mission of a
+Space Launch System
+(SLS) Block 1B rocket with an
+Exploration Upper Stage
+, lunar Block 1 Orion spacecraft, and a payload insertion of 50.7 tonnes (55.9 short tons; 112,000 lb). The plan was to rendezvous with an asteroid previously placed in lunar orbit by the robotic
+Asteroid Redirect Mission
+and have astronauts perform spacewalks and gather samples.
+[
+7
+]
+[
+8
+]
+After the cancellation of the Asteroid Redirect Mission in April 2017,
+[
+9
+]
+an 8-day mission was proposed with a crew of four astronauts, sent on a
+free-return trajectory
+around the Moon.
+[
+10
+]
+Another proposal suggested in 2017 was to take four astronauts aboard Orion on an 8-to-21-day trip around the Moon to deliver the first element of the
+Lunar Gateway
+.
+[
+11
+]
+In March 2018, it was decided to launch the first Gateway module on a commercial launch vehicle
+[
+12
+]
+because of delays in building the
+Mobile Launcher
+needed to hold the more powerful Exploration Upper Stage.
+[
+13
+]
+The SpaceX
+Falcon Heavy
+was selected as the launcher.
+[
+14
+]
+The Lunar Gateway was cancelled in March 2026.
+[
+15
+]
+Hardware development, testing and integration (2021–2026)
+SLS core stage
+for Artemis II lifted into High Bay 2 of the Vehicle Assembly Building shortly after stacking operations began in December 2024
+On February 11, 2023,
+NASA
+rotated the Artemis II core stage's engine section to a horizontal position, marking the final major milestone before integration with the rest of the vehicle. On March 20, the engine section was mated with the core stage in Building 103 at the
+Michoud Assembly Facility
+in
+New Orleans
+, Louisiana. In March 2023, NASA initially expected to deliver the completed core stage to the
+Kennedy Space Center
+(KSC) that summer,
+[
+16
+]
+but by May, the timeline had shifted to late autumn 2023.
+[
+17
+]
+[
+18
+]
+RS-25
+engines (serial numbers E2047, E2059, E2062, and E2063) were installed on the core stage in New Orleans by September 25, 2023.
+[
+19
+]
+[
+20
+]
+However, after a leak was discovered in its oxygen valve hydraulics, engine E2063 was replaced with E2061 in April 2025.
+[
+21
+]
+The fully outfitted core stage was delivered to KSC between July 16 and 25, 2024.
+[
+22
+]
+[
+23
+]
+[
+24
+]
+The adapters required for integration of the full launch vehicle also reached substantial completion in June 2024 and arrived at KSC in September 2024.
+[
+25
+]
+[
+26
+]
+The Artemis II crew was announced on April 3, 2023, by NASA Administrator
+Bill Nelson
+during his "State of NASA" address at a NASA facility at
+Ellington Field
+outside
+Houston
+, Texas,
+[
+27
+]
+and the crew made a public appearance that evening at nearby
+NRG Stadium
+during the
+2023 March Madness basketball championship game
+.
+[
+28
+]
+Orion spacecraft
+Integrity
+and its
+European Service Module
+for the Artemis II mission being prepared in March
+2025
+NASA
+had originally targeted September 2024 to begin rocket stacking operations. However, the schedule was delayed by more than two months due to investigations into issues with Orion's life support system and unexpected damage to Orion's
+heat shield
+observed after the
+Artemis I
+reentry.
+[
+29
+]
+Rocket stacking finally began on November 20, 2024.
+[
+30
+]
+Stacking was completed on October 20, 2025, with the installation of the fully integrated Orion, ESM, and launch abort system atop the SLS rocket.
+[
+31
+]
+Rollout of Artemis II from the Vehicle Assembly Building
+On January 18, 2026, the integrated SLS rocket, Orion capsule, and launch tower were rolled out from the
+Vehicle Assembly Building
+to
+Launch Complex 39B
+.
+[
+32
+]
+Launch date
+During preliminary reviews in 2011, the launch date was placed somewhere between 2019 and 2021, but afterwards the launch date was delayed to 2023.
+[
+33
+]
+[
+34
+]
+In January 2024, the mission was expected to launch in September 2025.
+[
+35
+]
+However, in October 2024, the
+NASA Office of Inspector General
+determined that the
+Exploration Ground Systems
+team had exhausted their time reserved for resolving any unforeseen issues, leading the office to determine that the September 2025 launch date would likely be delayed.
+[
+29
+]
+In December 2024, outgoing administrator Nelson announced that the launch was delayed due to the months of engineering investigations into issues with the life support system and heat shield, but they were targeting a launch in April 2026.
+[
+36
+]
+[
+37
+]
+In March 2025, AmericaSpace reported that the launch date might be accelerated by two months to February 2026. NASA responded in a statement, saying it could not confirm the revised date but noted, "We're looking for ways to enable an earlier launch if possible, potentially launching as soon as February 2026. A February target allows the agency to capitalize on efficiencies in the flow of operations to integrate the SLS rocket, Orion spacecraft, and supporting ground systems while maintaining crew safety as the top priority."
+[
+38
+]
+By August 2025, more mainstream outlets such as
+NASASpaceflight
+, journalist
+Eric Berger
+and US Senator and former astronaut
+Mark Kelly
+also reported that the mission had been moved to February 2026.
+[
+39
+]
+[
+40
+]
+In September, space agency officials announced that they were pursuing a launch window that opens on February 5, 2026.
+[
+41
+]
+For the launch of lunar missions, there are both monthly
+windows
+of a few days duration each lunar month, and daily windows lasting a few hours on days within the monthly window.
+[
+42
+]
+The revised Artemis II plan, which calls for Orion to conduct a shorter skip
+reentry
+, further constrains the days within a monthly window during which a launch can be conducted.
+[
+43
+]
+The earliest launch window for Artemis II was set for early February 2026.
+[
+44
+]
+[
+45
+]
+The
+January 2026 North American winter storm
+delayed preparations for the launch.
+[
+46
+]
+A
+wet dress rehearsal
+of the countdown occurred February 2.
+[
+47
+]
+After the test, NASA announced that the launch would be postponed to March due to a
+liquid hydrogen
+leak that occurred during the simulated countdown. In addition to the leak, a valve associated with Orion crew module hatch pressurization required retorquing, and closeout operations took longer than planned.
+[
+48
+]
+A second wet dress rehearsal occurred on February 19 and was successful.
+[
+49
+]
+On February 21, a
+helium
+flow issue was observed, triggering a rollback to the VAB and delaying the mission to April at the earliest.
+[
+50
+]
+[
+51
+]
+[
+2
+]
+The rollback began on February 25 at 9:38 am EST and arrived at the VAB at about 8:00 pm.
+[
+52
+]
+[
+53
+]
+NASA Administrator
+Jared Isaacman
+said that an actual launch date would be confirmed only after a successful wet dress rehearsal is complete and the results are analyzed.
+[
+32
+]
+[
+54
+]
+On March 12, after a
+Flight Readiness Review
+(FRR), seven two-hour launch windows were announced for April 1–6 and April 30.
+[
+55
+]
+The first one was at 6:24 pm EDT (22:24 UTC), April 1.
+On March 18, NASA announced that the Artemis II
+Space Launch System (SLS)
+rocket and
+Orion
+spacecraft would be rolled out the next day to Launch Pad 39B at the agency's Kennedy Space Center in Florida. Meanwhile, the Artemis II crew entered
+quarantine
+in Houston to ensure they remain healthy ahead of the launch.
+[
+56
+]
+On March 20, after a delay due to high winds,
+[
+57
+]
+the SLS was rolled out from the VAB to launch pad 39B a second time.
+[
+58
+]
+The mission launched on April 1, 2026, at 22:35:12
+UTC
+(6:35:12 pm
+EDT
+).
+[
+2
+]
+Heat shield concerns
+Artemis I heat shield showing damage after recovery
+After the uncrewed
+Artemis I
+mission in November 2022, NASA identified unexpected erosion of the Orion spacecraft's
+ablative heat shield
+after
+atmospheric reentry
+. Post-flight inspections found areas of char loss in the
+AVCOAT
+ablative material, in which portions of the material eroded more extensively than predicted by preflight models. NASA reported that temperatures within the crew module remained within design limits, but the unanticipated behavior prompted further analysis. Close-up imagery of the damage was not publicly released until May 2024, when it appeared in a report by the
+NASA Office of Inspector General
+.
+[
+59
+]
+In April 2024, NASA established an independent review team to assess the heat shield performance and the agency's proposed approach for the Artemis II mission. The review concluded in December 2024, after which NASA announced it would proceed with Artemis II using the existing heat shield. NASA held a press briefing to outline its findings, but the publicly released version of the review team's report was heavily redacted, prompting criticism from some former NASA engineers and astronauts regarding the level of disclosure.
+[
+60
+]
+NASA engineers determined that the char loss observed during Artemis I was caused by gases becoming trapped within the AVCOAT material, leading to cracking and localized material loss during reentry. Rather than replacing the heat shield for Artemis II, NASA elected to modify the reentry trajectory by increasing the descent angle, reducing the time the spacecraft would spend in the thermal environment associated with the damage. According to NASA, modeling and ground testing indicated this change would limit further char loss while remaining within structural and thermal margins.
+[
+60
+]
+As part of the certification process for Artemis II, NASA conducted additional testing and analysis, including evaluations of scenarios involving more extensive heat shield damage. NASA stated that these analyses showed the underlying structure of the Orion capsule would remain intact and capable of protecting the crew under conditions exceeding those expected during the mission reentry.
+[
+60
+]
+In January 2026, Isaacman stated that he supported proceeding with Artemis II using the existing heat shield after reviewing the agency's analysis and meeting with engineers and outside experts. Some participants who had previously expressed concerns indicated that the additional data addressed their questions, while others continued to object to flying the mission without a redesigned heat shield. NASA has stated that design changes addressing AVCOAT permeability are planned for the heat shield intended for Artemis III.
+[
+60
+]
+Crew
+The backup (standing left) and prime crew of Artemis II after a news conference in December 2024
+The crew of Artemis II outside the
+Operations and Checkout Building
+The crew of Artemis II training inside an Orion mock-up in January
+2025
+Prime crew
+Position
+Astronaut
+Commander
+Reid Wiseman
+,
+NASA
+Second spaceflight
+Pilot
+Victor Glover
+, NASA
+Second spaceflight
+Mission Specialist 1
+Christina Koch
+, NASA
+Second spaceflight
+Mission Specialist 2
+Jeremy Hansen
+,
+CSA
+First spaceflight
+Backup crew
+Position
+Astronaut
+Mission Specialist
+Andre Douglas
+, NASA
+Mission Specialist
+Jenni Gibbons
+, CSA
+Artemis II is crewed by four astronauts: commander
+Reid Wiseman
+, pilot
+Victor Glover
+, and mission specialist
+Christina Koch
+, all from NASA, along with mission specialist
+Jeremy Hansen
+from the
+Canadian Space Agency
+.
+[
+61
+]
+On November 22, 2023,
+Jenni Gibbons
+was named as Hansen's backup,
+[
+62
+]
+and on July 3, 2024,
+Andre Douglas
+was named backup for the three NASA astronauts.
+[
+63
+]
+Glover would become the first person of color, Koch the first woman, Wiseman the oldest person, and Hansen the first non-American to travel around the Moon. Hansen and Gibbons, both from
+Canada
+, were selected by the Canadian Space Agency as part of a 2020 treaty
+[
+64
+]
+between the United States and Canada that facilitated their participation in the Artemis program.
+[
+61
+]
+[
+65
+]
+[
+66
+]
+[
+67
+]
+This mission will break the record for the most people in deep space at once, set at three during
+Apollo 8
+in 1968.
+Mission
+Diagram showing the planned objectives of the Artemis II mission
+The Artemis II mission plan was to send four astronauts in the first crewed
+Orion spacecraft
+into a lunar flyby using the
+Block 1
+variant of the
+Space Launch System
+. The mission profile is a multi-
+trans-lunar injection
+(MTLI), or multiple departure burns, and includes a free-return trajectory from the Moon. The Orion spacecraft will be sent to a
+high Earth orbit
+with a period of roughly 24 hours. During this time the crew will perform various checkouts of the spacecraft's life support systems as well as an in-space rendezvous and proximity operations demonstration using the spent
+Interim Cryogenic Propulsion Stage
+(ICPS) as a target. When Orion reaches
+perigee
+once again, it will fire its main engine to complete the TLI maneuver, which will send it onto a lunar
+free-return trajectory
+, before returning to Earth.
+[
+6
+]
+[
+68
+]
+The crew arrived at KSC on March 27,
+[
+69
+]
+and the countdown started on March 30.
+[
+70
+]
+Mission overview
+Artemis II's trajectory can be divided into several key phases, over an approximately ten-day trip:
+[
+71
+]
+[
+72
+]
+Launch
+Key events from launch and ascent to space
+The mission launched aboard a Space Launch System (SLS) Block 1 rocket from Kennedy Space Center's Launch Complex 39B at 22:35:12
+UTC
+(6:35:12 p.m.
+EDT
+, local time at the launch site).
+[
+3
+]
+The four main engines ignited about seven seconds before liftoff, throttling to full power, with the
+solid rocket boosters
+igniting at T‑0, providing the majority of thrust for the first two minutes. Booster separation occurred at roughly 3,100 miles per hour (5,000 km/h) and an altitude of 30 miles (48 km). Wiseman monitored the launch from the left seat, although the flight is fully automated unless intervention is required, which would likely be to issue an abort command. The core stage burned for about eight minutes before separation, leaving Orion in a
+highly elliptical orbit
+with an
+apogee
+of roughly 1,200 nautical miles (2,200 km; 1,400 mi), nearly five times higher than the
+International Space Station
+. The Interim Cryogenic Propulsion Stage (ICPS) did not fire during the initial ascent.
+[
+73
+]
+Earth orbit and systems checkout
+Right after main-engine cutoff, Koch and Hansen were scheduled to unstrap from their seats and set up and test essential life support systems on the spacecraft including the water dispenser, firefighting masks, and toilet systems. All systems checked out, and the ICPS ignited at
+apogee
+, about 50 minutes after liftoff to raise Orion's
+perigee
+.
+[
+73
+]
+[
+74
+]
+When the spacecraft reached this new perigee, it executed a 15‑minute burn to increase the next apogee to 38,000 nautical miles (70,000 km; 44,000 mi), establishing a 23.5‑hour
+high Earth orbit
+.
+[
+73
+]
+After this burn, which expended nearly all of the fuel in the ICPS, Glover moved into the left seat at the primary controls of Orion and conducted a series of "proximity operations" with the ICPS, performing maneuvering and close formation flying to evaluate Orion's handling qualities using the
+Cooper–Harper rating scale
+. After these tests, Orion backed away and the ICPS burned its engines to place it into a
+graveyard orbit
+, as Orion entered automated control.
+[
+73
+]
+[
+75
+]
+At this time, the ICPS was also scheduled to deploy its rideshare
+CubeSats
+.
+[
+76
+]
+After these operations, the crew was to convert the cabin from launch to spaceflight configuration, set up exercise equipment, conduct stress tests of
+life-support systems
+through physical activity and have a meal.
+[
+73
+]
+The first sleep period of the mission was broken into two four-hour periods, interrupted by the need to monitor a burn by the European Service Module to raise the spacecraft's perigee.
+[
+77
+]
+After this burn, NASA managers reviewed the performance of the spacecraft before authorizing the final
+translunar injection
+(TLI) burn.
+[
+73
+]
+Translunar injection
+After completing high Earth orbit operations and system verification, Orion performed a translunar injection burn for 5 minutes, 49 seconds using its Service Module, placing the spacecraft on a trajectory toward the Moon. This precise maneuver sets Orion on a free-return trajectory, allowing it to loop around the Moon before returning to Earth.
+[
+78
+]
+Lunar flyby
+Orion will fly around the Moon at a closest approach of about 4,047 miles (6,513 km) from the far-side lunar surface. Its farthest distance from Earth is expected to be 252,799 miles (406,841 km).
+[
+79
+]
+The outbound journey and lunar flyby are expected to take about four days, during which the crew will monitor spacecraft systems, gather data on the effects of deep space travel, and perform trajectory correction burns as needed. During the flyby, Orion will
+use the Moon's gravity to assist
+its return to Earth on a free-return trajectory. NASA anticipates performing further trajectory correction burns during the four-day return flight to ensure accurate Earth re-entry.
+[
+76
+]
+Re-entry and splashdown
+Orion will re-enter Earth's atmosphere at about 25,000 miles per hour (40,000 km/h), the fastest crewed reentry ever attempted.
+[
+80
+]
+Initially, the mission was planned to use a "skip reentry", briefly dipping into the upper atmosphere to use its lift to bounce back outward, dissipating energy and enabling a more precise landing.
+[
+81
+]
+However, due to heat shield erosion observed during Artemis I, mission managers eliminated the skip reentry in favor of a steeper entry profile.
+[
+82
+]
+Splashdown is planned in the Pacific Ocean off San Diego, where the U.S. Navy will recover the crew and spacecraft using a
+San Antonio
+–class amphibious transport dock
+. The mission is expected to last about 10 days from launch to splashdown.
+Animation of Artemis II
+Earth-centered inertial
+reference frame
+Earth-centered
+frame rotating
+with Moon
+Earth
+·
+Artemis II
+·
+Moon
+News conference
+On January 16, 2026, NASA announced at a news conference that the mission was expected to last 10 days. Officials said the Artemis II rocket would roll out to the Kennedy Space Center the next day and would take up to 10 hours to be set up on the launchpad. The journey to the lunar vicinity was expected to last three days, and astronauts would spend one day in lunar observation of the
+far side of the Moon
+, with some parts seen up close by humans for the first time.
+[
+83
+]
+NASA would also fly a
+payload
+titled AVATAR (A Virtual Astronaut Tissue Analog Response) which can mimic individual astronaut organs, with Artemis II marking the first time that AVATAR is tested outside of the International Space Station and
+Van Allen Belt
+. Crew health for this mission is critical for missions in Deep Space in the future. NASA will also launch a new payload titled ARCHAR (Artemis Research for Crew Health And Readiness). For ARCHAR, crew members will wear movement and sleep monitors before, during, and after the mission to study real-time health and behavioral information for crew members so scientists can study sleep patterns and overall health performance.
+[
+83
+]
+Scientists will test
+immune biomarkers
+, with crew providing saliva samples before, during and after the mission to test their immune system and how they are affected by radiation, isolation, and the distance away from Earth during Deep Space flight. This mission will also allow astronauts and scientists to understand space weather that will be faced in future missions as well as how humans can survive and sustain themselves in space.
+[
+83
+]
+Upon completion of the mission, the astronauts will make a three-day journey back to Earth. They are slated to land in the Pacific Ocean near
+San Diego
+, where the
+U.S. Navy
+will conduct assessments to ensure a safe recovery of the astronauts. Once they are safely removed from Orion, the capsule will be towed by the Navy and the astronauts will be sent to a medical center for evaluation. Once the astronauts are safely back on Earth, they will be tested in an "obstacle course" to see how quickly they can function during a gravity spacewalk. The astronauts will also perform a simulated spacewalk to investigate how quickly they can adjust to a change of gravity for the landing on Moon and possible
+mission to Mars
+.
+[
+83
+]
+NASA has said that if a launch is unable to occur, they will conduct further tests that are dependent on the reason for why the launch, or multiple launches, were scrubbed. In the event of an unexpected issue, NASA is willing to make course-corrections for the
+Artemis III
+mission, slated for mid-2027. If the mission is fully successful, NASA will continue further Artemis missions and consider the possibility of a crewed launch to Mars, a feat that has never been accomplished before.
+[
+83
+]
+Wake-up calls
+Flight Day
+Song
+Artist
+Greeting
+Played for
+Links
+Day 1
+[
+a
+]
+"
+Sleepyhead
+"
+Young & Sick
+(
+Passion Pit
+cover)
+Day 2
+"
+Green Light
+"
+John Legend
+^
+Played to temporarily wake up the crew for the Perigee Raise Burn towards the end of Flight Day 1
+Optical communications
+Optical Communications System modules on the Orion spacecraft
+Artemis II is testing and demonstrating optical communications to and from Earth using the Orion Artemis II Optical Communications System (O2O).
+[
+84
+]
+The O2O hardware is integrated into the Orion spacecraft and included an optical module (a 4-inch [100 mm] telescope and two gimbals), a modem and control electronics.
+[
+84
+]
+O2O will communicate with ground stations in California and
+New Mexico
+.
+[
+84
+]
+The test device is sending data to Earth with a downlink rate of up to 260
+megabits
+per second.
+[
+85
+]
+CubeSat secondary payloads
+CubeSats Integration
+NASA's CubeSat Launch Initiative (CSLI) originally sought proposals in 2019 from U.S. institutions and companies to fly
+CubeSat
+missions as
+secondary payloads
+aboard the SLS on the Artemis II mission.
+[
+86
+]
+[
+87
+]
+NASA planned to accept 6-unit (12 kg, 26 lb) and 12-unit (20 kg, 44 lb) CubeSats,
+[
+88
+]
+which would be mounted on the inside of the stage adapter ring between the SLS upper stage and the Orion spacecraft, deploying after Orion separated into high Earth orbit.
+[
+88
+]
+Although selections were initially expected by February 2020,
+[
+86
+]
+all secondary payloads were removed from the mission in October 2021.
+[
+89
+]
+In September 2024, NASA announced that it would fly five CubeSats from international partners aboard the Artemis II mission. The payloads, selected from nations that are signatories to the
+Artemis Accords
+, are intended to advance global scientific and technological research while broadening international access to deep space.
+[
+90
+]
+The first CubeSat selected was Germany's
+TACHELES
+, which will examine the impact of space conditions on electrical components used in lunar vehicles.
+[
+91
+]
+In May 2025, NASA announced that it had selected the
+ATENEA
+satellite from
+Argentina
+'s
+National Space Activities Commission
+to join the mission, with goals to study radiation shielding, map the surrounding radiation environment, gather
+GPS
+data for mission planning, and test a long-distance communication system.
+[
+92
+]
+The third and fourth satellites are
+K-RadCube
+from the
+Korea AeroSpace Administration
+, which will study a
+dosimeter
+material made to mimic human tissue to measure the effects of space radiation, and the
+Space Weather CubeSat-1
+from the
+Saudi Space Agency
+to measure aspects of
+space weather
+in high Earth orbit.
+[
+93
+]
+The fifth CubeSat is an Avionics Unit.
+[
+94
+]
+Public outreach
+See also:
+Artemis I § Public outreach
+Souvenir boarding pass bearing a name which will fly around the Moon on the Artemis II mission
+To raise public awareness, NASA provided a website for members of the public to obtain a digital souvenir boarding pass for the mission. Before launch, people could enter their names online which will be stored on an
+SD card
+inside the Orion spacecraft when it flies around the Moon. The website produced a "boarding pass" image for download bearing the name or text entered by the website visitor.
+[
+95
+]
+On March 7, 2025, NASA announced the ZGI design challenge to global creators in order to design a mascot that would fly aboard Artemis II and serve as a
+zero gravity indicator
+. Over 2,600 submissions from over 50 countries were submitted to the contest to be judged and ultimately selected by the crew of the Artemis II. Prizes of
+US$1,225
+were to be awarded to the winner and 24 finalists for a total pool of
+US$23,275
+, along with miscellaneous prize packs.
+[
+96
+]
+[
+97
+]
+The crew of Artemis II posing with Rise, the zero gravity indicator at the Kennedy Space Center.
+On March 4, 2026, NASA published the astronauts' menu for Artemis II.
+[
+98
+]
+During a pre-launch ceremony at the Kennedy Space Center on March 27, 2026, mission specialist Christina Koch announced "Rise" by 8-year-old Lucas Ye of
+Mountain View, California
+, to be the winning design of the ZGI contest. The mascot, which evokes the famous
+Earthrise
+photograph from Apollo 8 by rendering the Moon wearing Earth as a
+baseball cap
+, was fabricated by NASA's thermal blanket lab for the flight and was tethered to the interior of the crew's cabin.
+[
+99
+]
+[
+69
+]
+Similar missions
+Artemis II's objectives are comparable to those of
+Apollo 8
+, the first crewed lunar mission of the
+Apollo program
+, in 1968. Unlike Apollo 8 and
+Apollo 10
+in 1969, which orbited the Moon without landing, Artemis II will not enter lunar orbit.
+[
+100
+]
+Instead, Artemis II will fly around the Moon on a
+free-return trajectory
+, like
+Apollo 13
+in 1970. While Apollo 13 came to 158 miles (254 km) above the lunar surface, Artemis II's closest approach will be ~4,700 miles (7,600 km), a little over two lunar diameters.
+See also
+List of Artemis missions
+List of missions to the Moon
+References
+^
+@NASA (September 24, 2025).
+"
+Integrity
+. That's what the Artemis II astronauts have decided to name their Orion spacecraft, which will take them from @NASAKennedy on their journey around the Moon and return them safely back to Earth"
+(
+Tweet
+)
+. Retrieved
+September 24,
+2025
+– via
+X (formerly Twitter)
+.
+^
+a
+b
+c
+Clark, Stephen (February 21, 2026).
+"NASA says it needs to haul the Artemis II rocket back to the hangar for repairs"
+.
+Ars Technica
+. Retrieved
+February 22,
+2026
+.
+^
+a
+b
+Low, Lauren E. (April 1, 2026).
+"Liftoff! NASA Launches Astronauts on Historic Artemis Moon Mission"
+.
+NASA
+. Retrieved
+April 1,
+2026
+.
+^
+Hill, Bill (March 2012).
+"Exploration Systems Development Status"
+(PDF)
+. NASA Advisory Council.
+Archived
+from the original on February 11, 2017
+. Retrieved
+July 21,
+2012
+.
+This article incorporates text from this source, which is in the
+public domain
+.
+^
+"Next Spaceflight"
+.
+Next Spaceflight
+.
+Archived
+from the original on November 21, 2021
+. Retrieved
+April 1,
+2026
+.
+^
+a
+b
+Hambleton, Kathryn (August 27, 2018).
+"First Flight With Crew Important Step on Long-Term Return to Moon"
+.
+www.nasa.gov
+.
+NASA
+.
+Archived
+from the original on August 30, 2018
+. Retrieved
+April 6,
+2023
+.
+^
+Wall, Mike (April 10, 2013).
+"Inside NASA's Plan to Catch an Asteroid (Bruce Willis Not Required)"
+.
+Space.com
+.
+Archived
+from the original on August 1, 2019
+. Retrieved
+April 11,
+2013
+.
+^
+Foust, Jeff
+(March 25, 2015).
+"NASA Selects Boulder Option for Asteroid Redirect Mission"
+.
+Space News
+.
+Archived
+from the original on October 7, 2023
+. Retrieved
+March 27,
+2015
+.
+^
+Foust, Jeff
+(June 14, 2017).
+"NASA closing out Asteroid Redirect Mission"
+.
+Space News
+.
+Archived
+from the original on June 15, 2017
+. Retrieved
+September 9,
+2017
+.
+^
+Hambleton, Kathryn (August 4, 2017).
+"NASA's First Flight With Crew Will Mark Important Step on Journey to Mars"
+.
+www.nasa.gov
+.
+NASA
+.
+Archived
+from the original on July 28, 2020
+. Retrieved
+December 8,
+2017
+.
+This article incorporates text from this source, which is in the
+public domain
+.
+^
+Gebhardt, Chris (April 6, 2017).
+"NASA finally sets goals, missions for SLS – eyes multi-step plan to Mars"
+.
+NASASpaceflight.com
+.
+Archived
+from the original on August 21, 2017
+. Retrieved
+May 3,
+2017
+.
+^
+"NASA FY 2019 Budget Overview"
+(PDF)
+.
+NASA
+. p. 14.
+Archived
+(PDF)
+from the original on December 4, 2019
+. Retrieved
+November 12,
+2021
+.
+Supports launch of the Power and Propulsion Element on a commercial launch vehicle as the first component of the LOP – Gateway
+This article incorporates text from this source, which is in the
+public domain
+.
+^
+Berger, Eric
+(April 13, 2018).
+"NASA may fly crew into deep space sooner, but there's a price"
+.
+Ars Technica
+.
+Archived
+from the original on October 26, 2019
+. Retrieved
+April 6,
+2023
+.
+^
+Foust, Jeff
+(February 10, 2021).
+"NASA selects Falcon Heavy to launch first Gateway elements"
+.
+Space News
+.
+Archived
+from the original on October 7, 2023
+. Retrieved
+September 4,
+2022
+.
+^
+Berger, Eric
+(March 25, 2026).
+"NASA kills lunar space station to focus on ambitious Moon base"
+.
+Ars Technica
+. Retrieved
+March 25,
+2026
+.
+^
+Richardson, Derek (March 23, 2023).
+"Artemis 2 Space Launch System core stage nearly complete"
+.
+SpaceFlight Insider
+.
+Archived
+from the original on March 31, 2023
+. Retrieved
+March 31,
+2023
+.
+^
+Clark, Stephen (September 29, 2023).
+"Rocket Report: Iran launches satellite; Artemis II boosters get train ride"
+.
+Ars Technica
+.
+Archived
+from the original on September 29, 2023
+. Retrieved
+October 2,
+2023
+.
+^
+Sloss, Philip (May 2, 2023).
+"Artemis II Moon mission transitioning from planning to preparation"
+.
+NASASpaceflight.com
+.
+Archived
+from the original on May 2, 2023
+. Retrieved
+June 6,
+2023
+.
+^
+Mohon, Lee; O'Brien, Kevin (October 27, 2022).
+"Space Launch System Engines: Launching Artemis Astronauts to the Moon"
+.
+NASA
+.
+Archived
+from the original on June 26, 2023
+. Retrieved
+June 26,
+2023
+.
+^
+Mohon, Lee (September 25, 2023).
+"All Engines Added to NASA's Artemis II Moon Rocket Core Stage"
+.
+NASA
+.
+Archived
+from the original on September 25, 2023
+. Retrieved
+September 25,
+2023
+.
+^
+Clark, Stephen (April 30, 2025).
+"NASA just swapped a 10-year-old Artemis II engine with one nearly twice its age"
+.
+Ars Technica
+. Retrieved
+May 6,
+2025
+.
+^
+Donaldson, Abbey A. (June 7, 2024).
+"NASA Invites Media to Rollout Event for Artemis II Moon Rocket Stage"
+.
+NASA
+. Retrieved
+June 12,
+2024
+.
+^
+"Artemis II Core Stage on the Move"
+.
+NASA
+. July 16, 2024.
+Archived
+from the original on December 13, 2025
+. Retrieved
+July 26,
+2024
+.
+^
+Core Stage for NASA's Artemis II Mission Arrives at Kennedy Space Center's Vehicle Assembly Building
+on
+YouTube
+^
+Mohon, Lee (June 25, 2024).
+"Six Adapters for Crewed Artemis Flights Tested, Built at NASA Marshall"
+.
+www.nasa.gov
+.
+NASA
+.
+Archived
+from the original on October 16, 2025
+. Retrieved
+June 26,
+2024
+.
+^
+Howell, Elizabeth (September 2, 2024).
+"The pieces of NASA's next 3 Artemis moon missions head to Florida launch site (photos)"
+.
+Space.com
+.
+Archived
+from the original on December 10, 2025
+. Retrieved
+September 13,
+2024
+.
+^
+Pearlman, Robert Z. (April 3, 2023).
+"NASA Announces the Astronaut Crew for Artemis II Lunar Flyby"
+.
+Scientific American
+.
+Archived
+from the original on April 3, 2023
+. Retrieved
+April 4,
+2023
+.
+^
+Koch, Christina [@Astro_Christina]
+(April 11, 2023).
+"You stood. All of you. You stood for taking on the challenge. For doing things that are hard. For exploring together. Of all the things we did last week to introduce Artemis II, this unexpected standing ovation was the moment I realized – You're all behind this. We are going"
+(
+Tweet
+) – via
+Twitter
+.
+^
+a
+b
+Berger, Eric
+(October 17, 2024).
+"It's increasingly unlikely that humans will fly around the Moon next year"
+.
+Ars Technica
+.
+Archived
+from the original on September 26, 2025
+. Retrieved
+October 20,
+2024
+.
+^
+Costa, Jason (November 20, 2024).
+"NASA Stacks First Artemis II Segment on Mobile Launcher"
+.
+blogs.nasa.gov
+.
+NASA
+.
+Archived
+from the original on December 26, 2024
+. Retrieved
+November 21,
+2024
+.
+^
+Clark, Stephen (October 24, 2025).
+"Rocket Report: China tests Falcon 9 lookalike; NASA's Moon rocket fully stacked"
+.
+Ars Technica
+.
+Archived
+from the original on November 13, 2025
+. Retrieved
+October 25,
+2025
+.
+^
+a
+b
+Chang, Kenneth (January 17, 2026).
+"NASA's Giant Rocket Completes Slow Roll Toward Artemis II Moon Voyage"
+.
+The New York Times
+.
+ISSN
+0362-4331
+. Retrieved
+January 18,
+2026
+.
+^
+Hambleton, Kathryn (March 8, 2019).
+"NASA's Deep Space Exploration System is Coming Together"
+.
+www.nasa.gov
+.
+NASA
+.
+Archived
+from the original on August 1, 2019
+. Retrieved
+March 10,
+2019
+.
+This article incorporates text from this source, which is in the
+public domain
+.
+^
+Sloss, Philip (December 28, 2018).
+"Crewed Orion spacecraft passes critical design review"
+.
+NASASpaceflight.com
+.
+Archived
+from the original on February 16, 2019
+. Retrieved
+March 9,
+2019
+.
+^
+Foust, Jeff
+(January 9, 2024).
+"NASA delays Artemis 2 and 3 missions"
+.
+Space News
+. Retrieved
+January 10,
+2024
+.
+^
+Chang, Kenneth (December 5, 2024).
+"NASA Missions to Return to the Moon Delayed Until 2026 and 2027"
+.
+The New York Times
+.
+Archived
+from the original on October 25, 2025
+. Retrieved
+December 6,
+2024
+.
+^
+Donaldson, Abbey A. (December 5, 2024).
+"NASA Shares Orion Heat Shield Findings, Updates Artemis Moon Missions"
+(Press release).
+NASA
+.
+Archived
+from the original on December 5, 2024
+. Retrieved
+December 6,
+2024
+.
+^
+Longo, Alex (March 22, 2025).
+"NASA Accelerates Artemis 2 by Two Months"
+.
+AmericaSpace
+.
+Archived
+from the original on January 13, 2026
+. Retrieved
+March 28,
+2025
+.
+^
+Rosenstein, Sawyer (August 2, 2025).
+"Artemis II astronauts discuss mission status ahead of in-capsule training"
+.
+NASASpaceflight.com
+.
+Archived
+from the original on January 2, 2026
+. Retrieved
+August 6,
+2025
+.
+^
+Berger, Eric [@SciGuySpace]
+(July 31, 2025).
+"Former astronaut Mark Kelly says Artemis II is launching in February 2026. This is consistent with the schedule I've been hearing. Officially NASA has said "no later than" April 2026"
+(
+Tweet
+)
+. Retrieved
+August 5,
+2025
+– via
+X (formerly Twitter)
+.
+^
+Berger, Eric
+(September 23, 2025).
+"NASA targeting early February for Artemis II mission to the Moon"
+.
+Ars Technica
+.
+Archived
+from the original on December 26, 2025
+. Retrieved
+September 24,
+2025
+.
+^
+Wheeler, Robin (2009).
+"Launch Windows Essay"
+.
+NASA
+.
+Archived
+from the original on September 7, 2025
+. Retrieved
+September 15,
+2025
+.
+^
+Davenport, Justin (December 5, 2024).
+"Artemis II rescheduled for spring of 2026 as program decides on path forward"
+.
+NASASpaceflight.com
+. Retrieved
+January 8,
+2026
+.
+^
+Berger, Eric [@SciGuySpace]
+(January 7, 2026).
+"Based upon information from a couple of people, as of last night NASA is still working toward the Feb. 5–11 launch window for Artemis II. A big tell will be whether NASA rolls the rocket to the pad about 10 days from now"
+(
+Tweet
+)
+. Retrieved
+January 7,
+2026
+– via
+X (formerly Twitter)
+.
+^
+Foust, Jeff
+(January 7, 2026).
+"NASA continues to work toward February launch of Artemis 2"
+.
+Space News
+. Retrieved
+January 8,
+2026
+.
+^
+Kraft, Rachel H. (January 30, 2026).
+"NASA Updates Artemis II Wet Dress Rehearsal, Launch Opportunities"
+.
+NASA
+.
+Archived
+from the original on February 1, 2026
+. Retrieved
+January 30,
+2026
+.
+^
+Schultz, Eric (January 28, 2026).
+"Marshall at center of return to moon with Artemis II"
+.
+The Redstone Rocket
+.
+Archived
+from the original on January 28, 2026
+. Retrieved
+January 28,
+2026
+.
+^
+"NASA Conducts Artemis II Fuel Test, Eyes March for Launch Opportunity"
+.
+NASA
+. February 3, 2026.
+Archived
+from the original on February 25, 2026
+. Retrieved
+February 3,
+2026
+.
+^
+Kraft, Rachel H. (February 19, 2026).
+"NASA Begins Artemis II Launch Pad Ops After Successful Fuel Test"
+.
+NASA
+. Retrieved
+February 20,
+2026
+.
+^
+"NASA to Rollback Artemis II Rocket, Spacecraft"
+.
+NASA
+. February 22, 2026.
+Archived
+from the original on February 27, 2026
+. Retrieved
+February 22,
+2026
+.
+^
+"NASA Troubleshooting Artemis II Rocket Upper Stage Issue, Preparing to Roll Back"
+.
+NASA
+. February 21, 2026
+. Retrieved
+February 21,
+2026
+.
+^
+"NASA Artemis II Rocket Rolls Back to Vehicle Assembly Building"
+.
+NASA
+. February 25, 2026
+. Retrieved
+February 25,
+2026
+.
+^
+"NASA Artemis II Rocket Returns for Repairs"
+.
+NASA
+. February 25, 2026
+. Retrieved
+February 25,
+2026
+.
+^
+Singh, Anamica (February 1, 2026).
+"Artemis 2 wet launch begins at NASA's Kennedy Space Center: Launch date, astronauts and other details"
+.
+Wion
+. Retrieved
+February 1,
+2026
+.
+^
+"NASA Now Targeting April 1 for Artemis II's Launch Around The Moon"
+.
+spacepolicyonline.com
+. March 12, 2026
+. Retrieved
+March 14,
+2026
+.
+^
+"NASA Finalizes Artemis II Rollout, Crew Begins Quarantine"
+.
+NASA
+. March 18, 2026
+. Retrieved
+March 18,
+2026
+.
+^
+"Artemis II Moon Rocket Heads Back to Launch Pad"
+.
+NASA
+. March 20, 2026
+. Retrieved
+March 20,
+2026
+.
+^
+"NASA's Artemis II Rocket Arrives at Launch Pad 39B"
+.
+NASA
+. March 20, 2026
+. Retrieved
+March 20,
+2026
+.
+^
+NASA's Readiness for the Artemis II Crewed Mission to Lunar Orbit
+(PDF)
+(Report).
+NASA Office of Inspector General
+. May 1, 2024. pp.
+8–
+11.
+Archived
+(PDF)
+from the original on October 2, 2024
+. Retrieved
+January 27,
+2026
+.
+^
+a
+b
+c
+d
+Berger, Eric
+(January 9, 2026).
+"Is Orion's heat shield really safe? New NASA chief conducts final review on eve of flight"
+.
+Ars Technica
+.
+Archived
+from the original on January 18, 2026
+. Retrieved
+January 27,
+2026
+.
+^
+a
+b
+O'Shea, Claire (April 3, 2023).
+"NASA Names Astronauts to Next Moon Mission, First Crew Under Artemis"
+.
+NASA
+.
+Archived
+from the original on July 22, 2023
+. Retrieved
+August 9,
+2023
+.
+Wall, Mike (April 3, 2023).
+"Meet the 4 astronauts flying on NASA's Artemis 2 moon mission"
+.
+Space.com
+.
+Archived
+from the original on May 29, 2023
+. Retrieved
+August 9,
+2023
+.
+Wattles, Jackie; Strickland, Ashley (April 3, 2023).
+"The four astronauts NASA picked for the first crewed moon mission in 50 years"
+.
+CNN
+.
+Archived
+from the original on August 10, 2023
+. Retrieved
+August 9,
+2023
+.
+Stamm, Amy (April 3, 2023).
+"Meet the Crew of Artemis II"
+.
+airandspace.si.edu
+.
+Archived
+from the original on April 8, 2023
+. Retrieved
+August 9,
+2023
+.
+^
+Nassar, Hana Mae (November 22, 2023).
+"Canadian astronauts receive new assignments"
+.
+citynews.ca
+. Vancouver.
+Archived
+from the original on November 22, 2023
+. Retrieved
+November 22,
+2023
+.
+^
+Howell, Elizabeth (July 3, 2024).
+"NASA announces Artemis 2 moon mission backup astronaut — Andre Douglas will support 2025 lunar liftoff"
+.
+Space.com
+. Retrieved
+July 6,
+2024
+.
+^
+"View Treaty – Canada.ca"
+.
+www.treaty-accord.gc.ca
+. Retrieved
+January 20,
+2026
+.
+^
+Connolly, Amanda (December 16, 2020).
+"A Canadian astronaut will be on NASA's Artemis deep space lunar orbit as well the first non American to leave earth orbit"
+.
+Global News
+.
+Archived
+from the original on December 16, 2020
+. Retrieved
+December 18,
+2020
+.
+^
+"
+"Meet the astronauts on NASA's Artemis II moon mission"
+"
+.
+NBC News
+.
+^
+"6 major records the Artemis II astronauts will smash as NASA returns to the moon"
+.
+Live Science
+. March 30, 2026
+. Retrieved
+March 30,
+2026
+.
+^
+Sloss, Philip (June 25, 2020).
+"NASA studying practice rendezvous options for Artemis 2 Orion"
+.
+NASASpaceflight.com
+.
+Archived
+from the original on June 27, 2021
+. Retrieved
+June 28,
+2021
+.
+^
+a
+b
+"Artemis II Crew Arrives at Launch Site, Shares Moon Mascot"
+.
+NASA
+. March 27, 2026
+. Retrieved
+March 31,
+2026
+.
+^
+"NASA's Artemis II Launch Mission Countdown Begins"
+.
+NASA
+. March 30, 2026
+. Retrieved
+March 31,
+2026
+.
+^
+"Artemis II"
+.
+www.esa.int
+.
+European Space Agency
+.
+Archived
+from the original on January 31, 2026
+. Retrieved
+June 3,
+2024
+.
+^
+"Artemis II"
+.
+NASA
+. April 3, 2025.
+Archived
+from the original on January 22, 2026
+. Retrieved
+September 13,
+2025
+.
+^
+a
+b
+c
+d
+e
+f
+Berger, Eric
+(October 1, 2025).
+"In their own words: The Artemis II crew on the frenetic first hours of their flight"
+.
+Ars Technica
+. Retrieved
+January 20,
+2026
+.
+^
+"Artemis II Flight Update: Perigee Raise Maneuver Complete; NASA to Hold Press Conference"
+.
+NASA
+. April 1, 2026
+. Retrieved
+April 2,
+2026
+.
+^
+"Artemis II Flight Update: Proximity Operations Complete, Perigee Raise Burn Up Next"
+.
+NASA
+. April 1, 2026
+. Retrieved
+April 2,
+2026
+.
+^
+a
+b
+Carruth, Alivia R. (February 28, 2023).
+"Artemis II Map"
+.
+NASA
+. Retrieved
+January 20,
+2026
+.
+^
+"Artemis II Flight Update: Perigee Raise Burn Complete"
+.
+NASA
+. April 2, 2026
+. Retrieved
+April 2,
+2026
+.
+^
+Edwards, Brooke (April 2, 2026).
+"NASA completes burn to send Artemis II toward moon"
+.
+Florida Today
+. Retrieved
+April 2,
+2026
+.
+{{
+cite news
+}}
+:  CS1 maint: url-status (
+link
+)
+^
+Ahn, Ashley; Chang, Kenneth (April 1, 2026).
+"When Will Artemis II Reach the Moon?"
+.
+The New York Times
+. Retrieved
+April 3,
+2026
+.
+^
+Clark, Stephen (January 17, 2026).
+"Managers on alert for "launch fever" as pressure builds for NASA's Moon mission"
+.
+Ars Technica
+. Retrieved
+January 20,
+2026
+.
+^
+"Orion Spacecraft to Test New Entry Technique on Artemis I Mission"
+.
+NASA
+. April 8, 2021
+. Retrieved
+January 20,
+2026
+.
+^
+David, Leonard (February 17, 2026).
+"The Artemis 1 moon mission had a heat shield issue. Here's why NASA doesn't think it will happen again on Artemis 2"
+.
+space.com
+.
+^
+a
+b
+c
+d
+e
+NASA's Artemis II Rollout and Mission Overview News Conference (Jan. 16, 2026)
+. NASA. January 15, 2026
+. Retrieved
+January 16,
+2026
+– via YouTube.
+^
+a
+b
+c
+Murphy, Kendall (June 3, 2021).
+"Lasers Light the Way for Artemis II Moon Mission"
+.
+esc.gsfc.nasa.gov
+.
+NASA
+/
+GSFC
+.
+Archived
+from the original on June 3, 2021
+. Retrieved
+April 6,
+2023
+.
+^
+Murphy, Kendall (August 11, 2022).
+"What's Next: The Future of NASA's Laser Communications"
+.
+www.nasa.gov
+.
+NASA
+.
+Archived
+from the original on March 3, 2023
+. Retrieved
+January 8,
+2026
+.
+^
+a
+b
+Hill, Denise (August 6, 2019).
+"NASA's CubeSat Launch Initiative Opens Call for Payloads on Artemis 2 Mission"
+.
+NASA
+.
+Archived
+from the original on August 6, 2019
+. Retrieved
+August 6,
+2019
+.
+NASA is seeking proposals from U.S. small satellite developers to fly their CubeSat missions as secondary payloads aboard the SLS on the Artemis 2 mission under the agency's CubeSat Launch Initiative (CSLI)
+This article incorporates text from this source, which is in the
+public domain
+.
+^
+Klotz, Irene (August 5, 2019).
+"NASA Scouting Cubesats For Artemis-2 Mission"
+.
+Aviation Week & Space Technology
+.
+Archived
+from the original on August 6, 2019
+. Retrieved
+August 6,
+2019
+.
+NASA on August 5 released a solicitation for cubesats to ride along with the first crewed flight of the Space Launch System rocket and Orion capsule, with the caveat that selected projects fill strategic knowledge gaps for future lunar and Mars exploration
+^
+a
+b
+Foust, Jeff
+(August 8, 2019).
+"NASA seeking proposals for cubesats on second SLS launch"
+.
+Space News
+.
+Archived
+from the original on May 15, 2023
+. Retrieved
+April 6,
+2023
+.
+^
+Kurkowski, Seth (October 21, 2021).
+"Alabama students forced to pivot satellite design after being dropped from Artemis II"
+. Space Explored.
+Archived
+from the original on October 21, 2021
+. Retrieved
+December 13,
+2021
+.
+^
+Kraft, Rachel H. (September 20, 2024).
+"NASA to Fly International CubeSats Aboard Artemis II Test Flight"
+.
+www.nasa.gov
+.
+NASA
+.
+Archived
+from the original on January 9, 2026
+. Retrieved
+May 7,
+2025
+.
+^
+"Artemis II – small German satellite to fly to the Moon"
+.
+www.dlr.de
+. September 18, 2024
+. Retrieved
+January 18,
+2026
+.
+^
+"NASA Signs Agreement with Argentina's Space Agency for Artemis II CubeSat"
+.
+www.nasa.gov
+.
+NASA
+. May 20, 2025.
+Archived
+from the original on November 27, 2025
+. Retrieved
+May 23,
+2025
+.
+^
+Lane, Russell; Beaman, David; Ryals, Courtney; Hitt, David (August 11, 2025).
+"Hitching A Ride on History: NASA's Space Launch System Artemis II CubeSats"
+.
+Small Satellite Conference
+.
+doi
+:
+10.26077/6469-38e7
+.
+^
+Mohon, Lee.
+"NASA's SLS Rocket: Secondary Payloads"
+.
+NASA
+. Retrieved
+February 5,
+2026
+.
+^
+Moskowitz, Clara (September 10, 2025).
+"Your Name Could Orbit the Moon with NASA's Artemis II"
+.
+Scientific American
+.
+Archived
+from the original on February 1, 2026
+. Retrieved
+January 8,
+2026
+.
+^
+"Moon Mascot: NASA Artemis II ZGI Design Challenge"
+.
+Freelancer
+. Archived from
+the original
+on June 27, 2025
+. Retrieved
+April 1,
+2026
+.
+^
+"NASA Shares Final Contenders for Artemis II Moon Mascot Design Contest – NASA"
+. August 22, 2025
+. Retrieved
+April 1,
+2026
+.
+^
+Paul, Andrew (March 4, 2026).
+"Artemis II astronauts will eat a lot of tortillas on their trip to the moon"
+.
+Popular Science
+. Retrieved
+March 5,
+2026
+.
+^
+America, Good Morning.
+"8-year-old's plush toy design going to the moon with Artemis II mission"
+.
+Good Morning America
+. Retrieved
+April 1,
+2026
+.
+^
+Wood, Charlie (February 25, 2017).
+"Apollo 8 redux – Why NASA may send humans around the Moon, again"
+.
+The Christian Science Monitor
+.
+Archived
+from the original on March 4, 2017
+. Retrieved
+March 4,
+2017
+.
+External links
+Wikimedia Commons has media related to
+Artemis 2
+.
+Artemis II
+, at NASA
+Mission Overview
+, at NASA
+Artemis II "Send Your Name to Space"
+, at NASA
+Artemis Real-time Orbit Website
+(AROW), at NASA
+Artemis-II
+at the
+Encyclopæedia Britannica
+v
+t
+e
+Spacecraft missions
+to the
+Moon
+Exploration
+programs
+American
+Apollo
+Artemis
+CLPS
+Lunar Orbiter
+Lunar Precursor
+Pioneer
+Ranger
+Surveyor
+Chinese
+Chang'e
+European
+Terrae Novae
+Indian
+Chandrayaan
+Japanese
+Japanese Lunar Exploration Program
+South Korean
+Korean Lunar Exploration Program
+Russian
+Luna-Glob
+Soviet
+Crewed
+Luna
+Lunokhod
+Zond
+Active
+missions
+Orbiters
+ARTEMIS
+CAPSTONE
+Chandrayaan-2
+Chang'e 5-T1
+Danuri
+Lunar Reconnaissance Orbiter
+Queqiao 1 and 2
+Tiandu-1
+2
+ICUBE-Q
+Landers
+Chang'e 4
+Rovers
+Yutu-2
+Flybys
+Artemis II
+Past
+missions
+Crewed landings
+Apollo 11
+12
+14
+15
+16
+17
+(
+List of Apollo astronauts
+)
+Orbiters
+Apollo 8
+10
+Artemis I
+Chang'e 1
+2
+5
+Chandrayaan-1
+3
+Clementine
+Explorer 35
+49
+GRAIL
+Hiten
+LADEE
+Longjiang-2
+Luna 10
+11
+12
+14
+19
+22
+Lunar Orbiter 1
+2
+3
+4
+5
+Lunar Prospector
+PFS-1
+PFS-2
+SMART-1
+SELENE (Kaguya, Okina, Ouna)
+Lunar Trailblazer
+Impactors
+LCROSS
+Luna 2
+Moon Impact Probe
+Ranger 4
+6
+7
+8
+9
+Landers
+Apollo Lunar Module
+×6
+Blue Ghost
+M1
+Chandrayaan-3
+Chang'e 3
+Chang'e 5
+6
+Luna 9
+13
+16
+17
+20
+21
+23
+24
+SLIM
+Surveyor 1
+3
+5
+6
+7
+Rovers
+Lunar Roving Vehicle
+Apollo 15
+16
+17
+Lunokhod 1
+2
+Yutu
+Pragyan 2
+3
+LEV-1
+LEV-2
+(
+Sora-Q
+)
+Jinchan
+Yaoki
+MAPP
+Micro-Nova
+AstroAnt
+Sample return
+Apollo 11
+12
+14
+15
+16
+17
+Luna 16
+20
+24
+Chang'e 5
+6
+Failed landings
+Beresheet
+Emirates Lunar Mission
+Hakuto-R M1
+M2
+IM-1
+2
+Luna 5
+7
+8
+15
+18
+25
+OMOTENASHI
+Surveyor 2
+4
+Vikram
+Peregrine
+Flybys
+4M
+Apollo 13
+Chang'e 5-T1
+Geotail
+Galileo
+ICE
+Longjiang-1
+Luna 1
+3
+4
+6
+LunaH-Map
+Lunar Flashlight
+Lunar IceCube
+LunIR
+Mariner 10
+NEA Scout
+Nozomi
+Pioneer 4
+Ranger 5
+STEREO
+TESS
+WMAP
+Wind
+Zond 3
+5
+6
+7
+8
+PAS-22
+ArgoMoon
+Planned
+missions
+Artemis
+IV
+(2028)
+V
+(2028)
+CLPS
+Blue Moon Pathfinder 1
+(2026)
+Griffin
+M1
+(2026)
+IM-3
+(2026)
+Blue Ghost
+M2
+(2026)
+Blue Moon Pathfinder 2
+(2027)
+Blue Ghost
+M3
+(2028)
+IM-4
+(2020s)
+IM-5
+(2030)
+ispace M5
+(2030)
+Luna-Glob
+26
+(2028)
+27A
+(2029)
+27B
+(2030)
+29
+(2032)
+28
+(2034)
+30
+(2036)
+CLEP
+Chang'e 7
+(2026)
+8
+(2028)
+Chandrayaan
+4
+(2027)
+5 (LUPEX)
+(2028)
+KLEP
+Korean lunar lander
+(2032)
+ESA
+Lunar Pathfinder
+(2026)
+LUMIO
+(2027)
+Moonlight Programme
+(2028)
+VMMO
+(2028)
+MAGPIE
+(2028)
+Máni
+(2029)
+Argonaut M1
+(2031)
+Others
+ispace M2.5
+(2027)
+DESTINY
++
+(2028)
+ispace M3
+(2028)
+ispace M4
+(2029)
+Cislunar Explorers
+(2020s)
+CU-E
+3
+(2020s)
+MoonRanger
+(2020s)
+International Lunar Research Station
+(2030s)
+Proposed
+missions
+Robotic
+ALINA
+Artemis-7
+Beresheet 2
+Blue Moon
+BOLAS
+Garatéa-L
+ISOCHRON
+LunaNet
+Lunar Crater Radio Telescope
+McCandless
+Moon Diver
+Moonraker
+Crewed
+DSE-Alpha
+Boeing Lunar Lander
+Lockheed Martin Lunar Lander
+Cancelled /
+concepts
+Altair
+Baden-Württemberg 1
+#dearMoon project
+European Lunar Explorer
+First Lunar Outpost
+International Lunar Network
+LEO
+LK
+Lunar-A
+Lunar Gateway
+Lunar Lander
+Lunar Mission One
+Lunar Observer
+Lunokhod 3
+MoonLITE
+MoonRise
+OrbitBeyond
+Project Harvest Moon
+Prospector
+Resource Prospector
+SELENE-2
+Ukrselena
+XL-1
+VIPER
+Related
+Colonization of the Moon
+"
+We choose to go to the Moon
+"
+"
+One small step
+"
+Google Lunar X Prize
+List of lunar probes
+List of missions to the Moon
+List of artificial objects on the Moon
+List of species that have landed on the Moon
+Lunar resources
+Apollo 17 Moon mice
+Moon landing conspiracy theories
+Third-party evidence for Apollo Moon landings
+Apollo 11 anniversaries
+List of crewed lunar landers
+Missions are ordered by launch date. Crewed missions are in
+italics
+.
+v
+t
+e
+Artemis program
+List of missions
+astronauts
+Commercial Lunar Payload Services
+Exploration Ground Systems
+Gateway Logistics Services
+Missions
+Uncrewed
+Artemis I
+(2022)
+Peregrine
+Mission One
+(2024)
+IM-1
+(2025)
+Blue Ghost Mission 1
+(2025)
+IM-2
+(2025)
+Blue Moon Pathfinder 1
+(2026)
+Blue Moon Pathfinder 2
+(2027)
+Crewed
+Artemis II
+(2026)
+Artemis III
+(2027)
+Artemis IV
+(2028)
+Artemis V
+(2028)
+Agencies
+NASA
+Australian Space Agency
+Canadian Space Agency
+European Space Agency
+Japan Aerospace Exploration Agency
+State Space Agency of Ukraine
+Korea Aerospace Research Institute
+New Zealand Space Agency
+Brazilian Space Agency
+Saudi Space Commission
+Facilities
+Cape Canaveral Space Force Station
+SLC-37B
+SLC-40
+SLC-41
+SLC-46
+Kennedy Space Center
+LC-39A
+LC-39B
+Mission Control Center
+SpaceX Starbase
+Vandenberg Space Force Base
+SLC-3E
+SLC-4E
+White Sands Missile Range
+Rockets
+Electron
+Falcon 9
+Falcon Heavy
+Space Launch System
+Starship
+Vulcan Centaur
+Ariane 6
+New Glenn
+Crewed spacecraft
+Human Landing System
+Starship
+Blue Moon
+Lunar Gateway
+Lunar Terrain Vehicle
+Orion
+European Service Module
+Robotic spacecraft
+Blue Ghost
+CAPSTONE
+HERACLES
+Argonaut
+Nova-C
+Peregrine
+VIPER
+rover
+Category
+v
+t
+e
+Orion spacecraft
+Components
+Crew module
+European Service Module
+Orbital Maneuvering System
+Programs
+Artemis
+Constellation
+Exploration Ground Systems
+Launch vehicles
+Delta IV Heavy
+Orion Abort Test Booster
+Space Launch System
+Precursors or Cancelled
+Crew Exploration Vehicle
+Ares V
+Ares I
+Missions
+Abort tests
+MLAS
+(Jul 2009)
+Pad Abort-1
+(May 2010)
+Ascent Abort-2
+(Jul 2019)
+Uncrewed
+Ares I-X
+(Oct 2009)
+Exploration Flight Test-1
+(Dec 2014)
+Artemis I
+(Nov 2022)
+Crewed
+Artemis II
+(2026)
+Artemis III
+(2027)
+Artemis IV
+(2028)
+Artemis V
+(2030)
+Future missions indicated in
+italics
+.
+Category
+v
+t
+e
+← 2025
+Orbital launches in
+2026
+2027 →
+January
+CSG-3
+Starlink G6-88
+(29 satellites)
+Starlink G6-96
+(29 satellites)
+Twilight
+(
+Pandora
+,
+SPARCS
+,
+BlackCAT
+, etc.)
+PSLV-C62
+(
+EOS-N1
+,
+KID
+, etc.)†
+Starlink G6-97
+(29 satellites)
+Yaogan-50 01
+SatNet LEO Group 18
+(9 satellites)
+Starlink G6-98
+(29 satellites)
+Alsat-3A
+Ceres-1S Y7
+(Tianqi 37, 38, 39, 40)
+Shijian-32
+†
+Ceres-2
+†
+NROL-105
+Starlink G6-100
+(29 satellites)
+SatNet LEO Group 19
+(9 satellites)
+Starlink G17-30
+(25 satellites)
+"The Cosmos Will See You Now"
+(2
+Open Cosmos
+satellites)
+Starlink G17-20
+(25 satellites)
+GPS-III 09 Ellison Onizuka
+Starlink G17-19
+(25 satellites)
+Neonsat-1A
+Starlink G6-101
+(29 satellites)
+Alsat-3B
+February
+Starlink G17-32
+(25 satellites)
+Kosmos 2600-2608
+Chinese reusable experimental spacecraft
+Starlink G17-33
+(25 satellites)
+Starlink G17-34
+(25 satellites)
+Jielong 3
+(PRSC-EO2, 6 satellites)
+Elektro-L №5
+USSF-87
+(
+GSSAP-7 & 8
+)
+Amazon Leo LE-01
+(32 satellites)
+Crew-12
+Starlink G17-13
+(24 satellites)
+Starlink G6-103
+(29 satellites)
+Starlink G10-36
+(29 satellites)
+Starlink G17-25
+(25 satellites)
+Starlink G6-104
+(28 satellites)
+Starlink G6-110
+(29 satellites)
+Starlink G17-26
+(25 satellites)
+Starlink G6-108
+(29 satellites)
+March
+Starlink G17-23
+(25 satellites)
+Starlink G10-41
+(29 satellites)
+Starlink G10-40
+(29 satellites)
+KAIROS F3
+†
+BlackSky Global 34
+Starlink G17-18
+(25 satellites)
+EchoStar XXV
+Alpha Block 1 FLTA007
+Guowang
+(9 satellites)
+Shiyan 30C, D
+Starlink G17-31
+(25 satellites)
+Starlink G10-48
+(29 satellites)
+Yaogan 50-02
+Kuaizhou 11 Y7
+Starlink G17-24
+(25 satellites)
+Starlink G10-46
+(29 satellites)
+Starlink G10-33
+(29 satellites)
+StriX-6
+Starlink G17-15
+(25 satellites)
+Progress MS-33
+Starlink G10-62
+(29 satellites)
+Jielong 3 Y10
+Rassvet Flight 3
+(16 satellites)
+SuperView Neo-2 05, 06
+Starlink G17-17
+(25 satellites)
+Shiyan-33
+Celeste IOD-1, IOD-2
+Kinetica 2
+(
+Qingzhou
+)
+Transporter-16
+April
+Artemis II
+Launches are separated by dots ( • ), payloads by commas ( , ), multiple names for the same satellite by slashes ( / ).
+Crewed flights
+are underlined. Launch failures are marked with the † sign. Payloads deployed from other spacecraft are (enclosed in parentheses).
+v
+t
+e
+People currently in space
+LEO
+International Space Station
+(
+Expedition 74
+)
+Soyuz MS-28
+Sergey Kud-Sverchkov
+Sergey Mikayev
+Christopher Williams
+SpaceX Crew-12
+Jessica Meir
+Jack Hathaway
+Sophie Adenot
+Andrey Fedyaev
+Tiangong
+(
+10th mission
+)
+Shenzhou 21
+Zhang Lu
+Wu Fei
+Zhang Hongzhang
+TLI
+Artemis II
+Victor Glover
+Jeremy Hansen
+Christina Koch
+Reid Wiseman
+ISS expeditions
+Spaceflights to the ISS
+crewed
+uncrewed
+ISS spacewalks
+ISS visitors
+ISS year-long mission
+Spaceflights in Tiangong Program
+Spaceflights to the Tiangong
+Tiangong expeditions
+Portals
+:
+Outer space
+Spaceflight
+United States
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Artemis_II&oldid=1346834952
+"
+Categories
+:
+2026 in spaceflight
+2026 in Florida
+April 2026 in the United States
+2026 on the Moon
+Artemis program
+Crewed missions to the Moon
+Crewed Orion missions
+Space Launch System
+Spacecraft launched in 2026
+Test spaceflights
+Hidden categories:
+Source attribution
+CS1 maint: url-status
+Articles with short description
+Short description is different from Wikidata
+Wikipedia pages semi-protected from banned users
+Current events from April 2026
+Use American English from March 2014
+All Wikipedia articles written in American English
+Use mdy dates from April 2026
+Commons category link from Wikidata
+This page was last edited on 3 April 2026, at 06:12
+(UTC)
+.
+Text is available under the
+Creative Commons Attribution-ShareAlike 4.0 License
+;
+additional terms may apply. By using this site, you agree to the
+Terms of Use
+and
+Privacy Policy
+. Wikipedia® is a registered trademark of the
+Wikimedia Foundation, Inc.
+, a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Artemis II
+51 languages
+Add topic
